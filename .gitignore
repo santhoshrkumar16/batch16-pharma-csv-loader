@@ -1,0 +1,22 @@
+# Local database credentials
+config/settings.ini
+.env
+
+# Log files
+logs/*.log
+
+# Processed and rejected files
+data/archive/*
+data/rejected/*
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/
